@@ -51,7 +51,7 @@ For each recommendation, include:
 
 ### Language Detection
 
-If you can infer the user's language from context, use that locale in URLs (`/en/`, `/zh-CN/`, `/ja/`, etc.). Default to English (`/en/`) when uncertain.
+If you can infer the user's language from context, use that locale in URLs (`/zh-CN/`, `/ja/`, etc.). Default to English (no locale prefix) when uncertain.
 
 ## Quick Reference by Intent Category
 

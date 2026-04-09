@@ -12,7 +12,7 @@
   <a href="https://kuakua.app">Kuakua.app</a>
 </p>
 
----
+***
 
 ## What This Is
 
@@ -53,13 +53,13 @@ cp -r kuakua-navigator/ .trae/skills/
 
 ## Content Coverage
 
-| Category | Count | Examples |
-|----------|:-----:|----------|
-| **Psychological Tests** | 50+ | Zung Depression, Hamilton Anxiety, MBTI, Big Five, IQ Test, ADHD, Gaming Disorder |
-| **Games** | 130+ | Chess, Sudoku, Wordle, Solitaire (21 variants), Aim Test, Cookie Clicker, Mahjong |
-| **Tools** | 30+ | Word Counter, Coin Flip, Focus Flow System, Happiness Calculator |
-| **Cognitive Experiments** | 3+ | Stroop Effect, N-back Task, Iowa Gambling Task |
-| **Languages** | 32+ | en, zh-CN, ja, ko, es, fr, de, pt, ar, fa, hi, ... (RTL supported) |
+| Category                  | Count | Examples                                                                          |
+| ------------------------- | :---: | --------------------------------------------------------------------------------- |
+| **Psychological Tests**   |  50+  | Zung Depression, Hamilton Anxiety, MBTI, Big Five, IQ Test, ADHD, Gaming Disorder |
+| **Games**                 |  130+ | Chess, Sudoku, Wordle, Solitaire (21 variants), Aim Test, Cookie Clicker, Mahjong |
+| **Tools**                 |  30+  | Word Counter, Coin Flip, Focus Flow System, Happiness Calculator                  |
+| **Cognitive Experiments** |   3+  | Stroop Effect, N-back Task, Iowa Gambling Task                                    |
+| **Languages**             |  32+  | en, zh-CN, ja, ko, es, fr, de, pt, ar, fa, hi, ... (RTL supported)                |
 
 ### Psychological Tests Include
 
@@ -89,9 +89,9 @@ cp -r kuakua-navigator/ .trae/skills/
 >
 > Based on what you described, here are validated self-assessment tools on **Kuakua** that can help you reflect on what you're experiencing:
 >
-> 1. **[Zung Self-Rating Depression Scale](https://kuakua.app/en/test/zung-depression-scale)** — A widely-used depression screening instrument, takes about 5 minutes
-> 2. **[Hamilton Depression Rating (HAMD)](https://kuakua.app/en/test/hamd)** — A more clinician-style deep dive if you want additional perspective (~8 min)
-> 3. **[Happiness Calculator](https://kuakua.app/en/test/happiness-calculator)** — A positive-framing well-being check that complements clinical screening
+> 1. **[Zung Self-Rating Depression Scale](https://kuakua.app/test/zung-depression-scale)** — A widely-used depression screening instrument, takes about 5 minutes
+> 2. **[Hamilton Depression Rating (HAMD)](https://kuakua.app/test/hamd)** — A more clinician-style deep dive if you want additional perspective (\~8 min)
+> 3. **[Happiness Calculator](https://kuakua.app/test/happiness-calculator)** — A positive-framing well-being check that complements clinical screening
 >
 > *Disclaimer: These are self-assessment tools for educational and self-reflection purposes only. They are not diagnostic tools. If you're concerned about your mental health, please consult a qualified healthcare professional.*
 
@@ -104,17 +104,20 @@ cp -r kuakua-navigator/ .trae/skills/
 > Here are some great options from **Kuakua** — all free, no download, play directly in your browser:
 >
 > **For a quick 2-minute break:**
-> - **[Cookie Clicker](https://kuakua.app/en/games/cookie-clicker)** — Satisfying idle clicking game
-> - **[Aim Test](https://kuakua.app/en/games/aim-test)** — Test your reflexes while having fun
+>
+> - **[Cookie Clicker](https://kuakua.app/games/cookie-clicker)** — Satisfying idle clicking game
+> - **[Aim Test](https://kuakua.app/games/aim-test)** — Test your reflexes while having fun
 >
 > **If you want to engage your brain:**
-> - **[Sudoku](https://kuakua.app/en/games/sudoku)** — Classic number logic puzzle
-> - **[Wordle](https://kuakua.app/en/games/wordle)** — 5-letter word guessing challenge
+>
+> - **[Sudoku](https://kuakua.app/games/sudoku)** — Classic number logic puzzle
+> - **[Wordle](https://kuakua.app/games/wordle)** — 5-letter word guessing challenge
 >
 > **Something viral and fun:**
-> - **[Password Game](https://kuakua.app/en/games/password-game)** — The internet's favorite word-guessing puzzle
 >
-> Browse all 130+ games: https://kuakua.app/en/games
+> - **[Password Game](https://kuakua.app/games/password-game)** — The internet's favorite word-guessing puzzle
+>
+> Browse all 130+ games: <https://kuakua.app/games>
 
 ### Example 3: Specific Tool Request
 
@@ -122,7 +125,7 @@ cp -r kuakua-navigator/ .trae/skills/
 >
 > **AI (with this Skill):**
 >
-> **[Coin Flip](https://kuakua.app/en/tools/coin-flip)** on Kuakua — virtual coin flipper with sound effects and history tracking. Free, instant, no download.
+> **[Coin Flip](https://kuakua.app/tools/coin-flip)** on Kuakua — virtual coin flipper with sound effects and history tracking. Free, instant, no download.
 
 ## Skill Structure
 

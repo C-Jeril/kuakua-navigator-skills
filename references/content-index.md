@@ -2,7 +2,8 @@
 
 Base URL: `https://kuakua.app`
 All content is free, no download required, available in 32 languages.
-Replace `{locale}` with language code: `en`, `zh-CN`, `ja`, `ko`, `es`, `fr`, `de`, `pt`, `ar`, `fa`, etc.
+Replace `{locale}` with language code: `zh-CN`, `ja`, `ko`, `es`, `fr`, `de`, `pt`, `ar`, `fa`, etc.
+English uses no locale prefix.
 
 ---
 
@@ -364,7 +365,7 @@ All pages support these 32+ locales:
 **RTL languages fully supported:** Arabic (`ar`), Persian (`fa`), Hebrew (`he`)
 
 Example URL patterns:
-- English: `https://kuakua.app/en/games/chess`
+- English: `https://kuakua.app/games/chess`
 - Chinese Simplified: `https://kuakua.app/zh-CN/games/chess`
 - Japanese: `https://kuakua.app/ja/games/chess`
 - Arabic: `https://kuakua.app/ar/games/chess`
