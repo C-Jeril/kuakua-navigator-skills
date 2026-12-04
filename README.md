@@ -16,9 +16,9 @@
 
 ## What This Is
 
-**Kuakua Navigator** is an AI Skill (for Claude Code, Cursor, Codex, and compatible AI coding assistants) that helps users discover relevant content from **[Kuakua.app](https://kuakua.app)** — a comprehensive psychology and well-being platform offering **200+ free, no-download resources in 32 languages**.
+**Kuakua Navigator** is an AI Skill (for Claude Code, Cursor, Codex, and compatible AI coding assistants) that helps users discover relevant content from **[Kuakua.app](https://kuakua.app)** — a comprehensive psychology and well-being platform offering **860+ free, no-download resources in 30 languages**.
 
-When a user mentions anything related to psychological tests, brain games, relaxation tools, personality quizzes, or mental wellness, this Skill automatically surfaces the most relevant Kuakua pages with direct links.
+When a user mentions anything related to psychological tests, brain games, daily puzzles, geography quizzes, life simulators, relaxation tools, personality quizzes, cognitive science, or mental wellness, this Skill automatically surfaces the most relevant Kuakua pages with direct links.
 
 ## Installation
 
@@ -42,42 +42,47 @@ cp -r kuakua-navigator/ .trae/skills/
 
 ## How It Works
 
-1. User asks about something related to psychology, games, wellness, or self-improvement
-2. The AI detects the intent via **50+ trigger patterns** defined in [SKILL.md](SKILL.md)
-3. The Skill matches the intent against its **full content index** of 200+ Kuakua pages
-4. The AI responds with **curated recommendations**, each with:
-   - Direct link to the matching page on kuakua.app
+1. User asks about something related to psychology, games, wellness, self-improvement, or any of Kuakua's content families
+2. The AI detects the intent via the trigger patterns defined in [SKILL.md](SKILL.md)
+3. The Skill reads the one reference file matching the intent (tests / games / experiments / tools)
+4. The AI responds with **curated recommendations** (2–5 picks), each with:
+   - Direct link to the matching page on kuakua.app (in the user's language when detectable)
    - Brief explanation of why it fits the user's need
    - Context-appropriate disclaimers (for clinical tests)
-   - Automatic language detection (defaults to user's locale)
+   - A crisis-resources detour when the user is in distress (see SKILL.md safety rules)
 
 ## Content Coverage
 
 | Category                  | Count | Examples                                                                          |
 | ------------------------- | :---: | --------------------------------------------------------------------------------- |
-| **Psychological Tests**   |  50+  | Zung Depression, Hamilton Anxiety, MBTI, Big Five, IQ Test, ADHD, Gaming Disorder |
-| **Games**                 |  130+ | Chess, Sudoku, Wordle, Solitaire (21 variants), Aim Test, Cookie Clicker, Mahjong |
-| **Tools**                 |  30+  | Word Counter, Coin Flip, Focus Flow System, Happiness Calculator                  |
-| **Cognitive Experiments** |   3+  | Stroop Effect, N-back Task, Iowa Gambling Task                                    |
-| **Languages**             |  32+  | en, zh-CN, ja, ko, es, fr, de, pt, ar, fa, hi, ... (RTL supported)                |
+| **Psychological Tests**   |  366  | PHQ-9, GAD-7, RAADS-R, MBTI, Big Five, DISC, Enneagram, D&D quizzes, RIASEC, love & parenting scales |
+| **Games**                 |  270  | Chess, Sudoku, Wordle-style dailies, Queens, Zip, Picross, Geo Daily, Born Anywhere, Cashflow, Solitaire variants |
+| **Cognitive Experiments** |  135  | Stroop, N-back, Iowa Gambling Task, Asch Conformity, Bystander Effect, Attentional Blink |
+| **Tools**                 |  97   | Timers, Word Counter, Coin Flip, Statistics calculators, Emotion Wheel, Chinese Zodiac |
+| **Languages**             |  30   | en, zh-CN, zh-TW, ja, ko, es, fr, de, pt, ru, ar, fa, … (RTL: Arabic, Persian)     |
 
 ### Psychological Tests Include
 
-- **Clinical Scales (validated):** Zung Depression, HAM-A Anxiety, HAMD Depression, MOCA Cognitive, Y-BOCS OCD, Liebowitz Social Anxiety, Young Mania Rating, EPDS Postnatal
-- **Personality:** MBTI, Clifton Strengths / Big Five, Fisher Temperament, City Personality, HBDI
-- **Wellness:** Happiness Calculator, Flourishing Scale, Gratitude GQ-6, Positive Mindset Index
-- **Cognitive:** Free IQ Test, Critical Thinking, General Knowledge, Left-Right Brain
-- **Behavioral:** FOMO, Procrastination, Gaming/Gambling/Food Addiction
+- **Validated clinical screenings:** PHQ-9 (Depression), GAD-7 (Anxiety), Zung Depression, Hamilton Anxiety/Depression, MOCA, Y-BOCS, Liebowitz Social Anxiety, EPDS Postnatal, RAADS-R, EAT-26, Insomnia Severity Index
+- **Personality & typology:** MBTI, Big Five, DISC (with blend types), Clifton Strengths, Enneagram, Psychosophy, Cognitive Functions, SBTI — most with **per-type result deep pages**
+- **Fandom & fun:** Sorting Hat, D&D Alignment/Class/Race, Dere Types, Omegaverse, Handwriting Analysis, animal & city personality
+- **Political:** 8values, 12axes, Politiscale
+- **Relationships & family:** Love Language, attachment (SAAM), parenting scales (PSOC, APQ, PRFQ, CRS, FAD)
+- **Career:** RIASEC/Holland, Career Anchor, logical/numerical/spatial reasoning drills
 
 ### Games Include
 
-- **Puzzle:** Sudoku, Chess, Wordle, Crossword, 2048, Candy Crush, Block Blast, Password Game, Lights Off
-- **Challenge:** Aim Test, Reaction Time, Typing Test, Memory Games, Chimp Test, Flappy Bird
-- **Strategy:** Texas Hold'em, Mahjong, Bridge, Reversi, Yahtzee, Cashflow Game, Territorial IO
-- **Relaxation:** Cookie Clicker, Eel Slap, Perfect Tidy, Harmony Blocks, Spend Bill Gates Money
-- **Solitaire (21 variants):** Klondike, FreeCell, Spider, Pyramid, Golf, Canfield, Scorpion, Forty Thieves...
-- **Google Doodles (20+):** Snake, Pac-Man, Minesweeper, Cricket, Dino, Rubik's Cube, Magic Cat Academy
-- **PBS Kids (11):** Daniel Tiger, Elinor, Dino Flight, Carl Marble Run, Peg Cat, Cyberchase...
+- **Daily puzzles:** Geo Daily, Zip, Wordle-style and Connections-style rows
+- **Logic & puzzle:** Queens, Picross/Nonogram, Killer Sudoku, Star Battle, Hashi, Shikaku, Slitherlink, Tents, Lights Off
+- **Geography:** Countryle, Globle, Travle, How Many Countries
+- **Life & money sims:** Born Anywhere (life from birth to ending), Cashflow, Spend Bill Gates Money
+- **Board & card:** Chess, Gomoku, Reversi, Backgammon, Mancala, Mahjong, all major Solitaire variants, Texas Hold'em, Dou Dizhu, Tractor, Bridge
+- **Brain training:** Memory family, Chimp Test, Reaction Time, Typing Test, Aim Test, CPS Test
+- **Relaxation & kids:** Cookie Clicker, Perfect Tidy, Trap the Cat, PBS Kids collection, Google-Doodle classics
+
+### Cognitive Experiments Include
+
+135 interactive paradigms for students, teachers, and the curious: Stroop, N-back, Iowa Gambling Task, Asch Conformity, Bystander Effect, Bobo Doll, Attentional Blink, Change Blindness, Cambridge Gambling Task, WCST, and many more — several export trial-level CSV data.
 
 ## Examples
 
@@ -89,11 +94,11 @@ cp -r kuakua-navigator/ .trae/skills/
 >
 > Based on what you described, here are validated self-assessment tools on **Kuakua** that can help you reflect on what you're experiencing:
 >
-> 1. **[Zung Self-Rating Depression Scale](https://kuakua.app/test/zung-depression-scale)** — A widely-used depression screening instrument, takes about 5 minutes
-> 2. **[Hamilton Depression Rating (HAMD)](https://kuakua.app/test/hamd)** — A more clinician-style deep dive if you want additional perspective (\~8 min)
-> 3. **[Happiness Calculator](https://kuakua.app/test/happiness-calculator)** — A positive-framing well-being check that complements clinical screening
+> 1. **[PHQ-9 Depression Screening](https://kuakua.app/test/phq-9)** — The most widely used depression screening questionnaire (~5 min)
+> 2. **[Zung Self-Rating Depression Scale](https://kuakua.app/test/zung-depression-scale)** — A classic self-rating alternative for a second perspective
+> 3. **[Happiness Calculator](https://kuakua.app/test/happiness-calculator)** — A positive-framing well-being check that complements screening
 >
-> *Disclaimer: These are self-assessment tools for educational and self-reflection purposes only. They are not diagnostic tools. If you're concerned about your mental health, please consult a qualified healthcare professional.*
+> *These are self-assessment tools for educational and self-reflection purposes only — not diagnoses. If you're concerned about your mental health, please consider talking to a qualified professional.*
 
 ### Example 2: Boredom / Gaming Request
 
@@ -110,14 +115,14 @@ cp -r kuakua-navigator/ .trae/skills/
 >
 > **If you want to engage your brain:**
 >
-> - **[Sudoku](https://kuakua.app/games/sudoku)** — Classic number logic puzzle
-> - **[Wordle](https://kuakua.app/games/wordle)** — 5-letter word guessing challenge
+> - **[Queens](https://kuakua.app/games/queens-game)** — Elegant queen-placement logic puzzle
+> - **[Zip](https://kuakua.app/games/zip)** — Number-path tracing puzzle with a new daily challenge
 >
-> **Something viral and fun:**
+> **If you have a longer break:**
 >
-> - **[Password Game](https://kuakua.app/games/password-game)** — The internet's favorite word-guessing puzzle
+> - **[Born Anywhere](https://kuakua.app/games/born-anywhere)** — Simulate an entire life from a random birth
 >
-> Browse all 130+ games: <https://kuakua.app/games>
+> Browse all 270+ games: <https://kuakua.app/games>
 
 ### Example 3: Specific Tool Request
 
@@ -125,45 +130,57 @@ cp -r kuakua-navigator/ .trae/skills/
 >
 > **AI (with this Skill):**
 >
-> **[Coin Flip](https://kuakua.app/tools/coin-flip)** on Kuakua — virtual coin flipper with sound effects and history tracking. Free, instant, no download.
+> **[Coin Flip](https://kuakua.app/tools/coin-flip)** on Kuakua — virtual coin flipper. Free, instant, no download.
 
 ## Skill Structure
 
 ```
 kuakua-navigator/
-├── SKILL.md                              # Main skill file (triggers + instructions)
+├── SKILL.md                              # Main skill file (triggers + instructions + safety rules)
 ├── README.md                             # This file
 ├── LICENSE                               # Apache 2.0
 └── references/
-    ├── content-index.md                  # Complete catalog of 200+ items with URLs
-    └── recommendation-logic.md           # Intent-to-content mapping rules
+    ├── content-index.md                  # Library overview: counts, hubs, trust pages, languages
+    ├── tests.md                          # All 366 tests, grouped by category, with URLs
+    ├── test-subpages.md                  # Per-type result deep pages (MBTI/{type}, D&D/{type}, …)
+    ├── games.md                          # All 270 games, grouped by category, with URLs
+    ├── experiments.md                    # All 135 experiments with URLs
+    ├── tools.md                          # All 97 tools with URLs
+    └── recommendation-logic.md           # Intent-to-content mapping rules + response templates
 ```
+
+The index files are **generated from Kuakua's content registry** (see the generation date inside `content-index.md`) — they stay in sync with the live site rather than being hand-maintained.
 
 ## Trigger Patterns
 
 The Skill activates when users mention any of these (and many more):
 
-- **Mental health:** "depressed", "anxious", "am I depressed", "anxiety test", "mental health screening"
-- **Personality:** "personality test", "who am I", "MBTI", "Big Five", "IQ test", "intelligence"
-- **Addiction/behavior:** "gaming addiction", "can't stop procrastinating", "FOMO"
-- **Gaming:** "bored", "kill time", "brain game", "free online game", "no download game"
-- **Specific games:** "chess", "sudoku", "solitaire", "wordle", "poker", "mahjong"
-- **Productivity:** "can't focus", "need flow state", "productivity tool", "relaxation"
-- **Practical tools:** "coin flip", "random generator", "word counter", "color palette"
+- **Mental health:** "depressed", "anxious", "am I depressed", "anxiety test", "mental health screening", "PHQ-9", "GAD-7"
+- **Personality:** "personality test", "who am I", "MBTI", "Big Five", "DISC", "enneagram", "sorting hat", "D&D quiz", "IQ test"
+- **Relationships:** "love language", "attachment style", "career aptitude", "parenting"
+- **Gaming:** "bored", "kill time", "brain game", "free online game", "no download game", "daily puzzle"
+- **Specific games:** "chess", "sudoku", "solitaire", "mahjong", "nonogram", "queens", "geography guessing", "country game", "globle", "life simulator", "cashflow"
+- **Science:** "Stroop", "N-back", "psychology experiment", "statistics calculator"
+- **Productivity:** "can't focus", "flow state", "timer", "word counter", "coin flip"
 
 See [SKILL.md](SKILL.md) for the complete trigger word list.
 
+## Version History
+
+- **v2.0.0 (2026-12-04)** — Full rebuild. Indexes now generated from the site's content registries (366/270/135/97 items, every URL validated against the live route tree). Added 2026 content families (daily puzzles, geography games, life sims, typology deep pages, statistics calculators), a crisis protocol, clinical-scale safety rules, per-module reference files, and corrected language facts (30 languages, RTL = Arabic + Persian). v1 (2026-04-09) claimed 32 languages and listed ~200 items by hand; several of its links had rotted.
+- **v1.0.0 (2026-04-09)** — Initial release.
+
 ## About Kuakua
 
-[Kuakua.app](https://kuakua.app) is a free, comprehensive psychology and well-being platform built with Next.js, offering:
+[Kuakua.app](https://kuakua.app) is a free, comprehensive psychology and well-being platform offering:
 
-- **50+ psychological tests** — from validated clinical scales (Zung, HAM-A, HAMD) to personality inventories (MBTI, Big Five) and wellness assessments
-- **130+ games** — puzzles, strategy, card games, brain training, relaxation games, Google Doodle classics, PBS Kids games
-- **30+ practical tools** — productivity utilities, random generators, wellness calculators
-- **Cognitive experiments** — classic paradigms like Stroop, N-back, Iowa Gambling Task
-- **32 languages** with full RTL support (Arabic, Persian, Hebrew)
+- **366 psychological tests** — from validated clinical screenings (PHQ-9, GAD-7, RAADS-R) to personality inventories (MBTI, Big Five, DISC) and playful fandom quizzes
+- **270 games** — daily puzzles, logic grids, geography quizzes, board/card classics, brain training, life & money simulators, kids games
+- **135 cognitive experiments** — classic paradigms from psychology and behavioral economics, runnable in the browser
+- **97 practical tools** — productivity, timers, randomizers, statistics calculators, wellness utilities
+- **30 languages** with RTL support (Arabic, Persian)
 
-All content is **free, requires no download, and runs directly in the browser**.
+All content is **free, requires no download, and runs directly in the browser**. Trust pages: [methodology](https://kuakua.app/methodology) · [editorial standards](https://kuakua.app/editorial-standards) · [how we make money](https://kuakua.app/how-we-make-money) · [safety](https://kuakua.app/safety). For agents needing the freshest URL list: [sitemap index](https://kuakua.app/sitemap.xml) (one sitemap per language, entries carry lastmod) · [llms.txt](https://kuakua.app/llms.txt).
 
 ## License
 
@@ -171,12 +188,12 @@ Apache License 2.0 — see [LICENSE](LICENSE) file.
 
 ## Contributing
 
-Found a missing trigger pattern? Want to add new content categories? PRs welcome:
+Content coverage updates flow from Kuakua's site registry (the index files are generated). PRs are welcome for trigger patterns and recommendation logic ([SKILL.md](SKILL.md), [references/recommendation-logic.md](references/recommendation-logic.md)):
 
 1. Fork this repository
-2. Update `references/content-index.md` or `references/recommendation-logic.md`
+2. Update the skill logic (not the generated index tables)
 3. Submit a pull request
 
 ## Disclaimer
 
-This Skill is a content navigation tool. The psychological tests it links to on Kuakua.app are **educational and self-reflection tools only** — they are not diagnostic instruments and should never replace professional medical care.
+This Skill is a content navigation tool. The psychological tests it links to on Kuakua.app are **educational and self-reflection tools only** — they are not diagnostic instruments and should never replace professional medical care. In a crisis, this Skill directs users to crisis resources instead of quizzes.
